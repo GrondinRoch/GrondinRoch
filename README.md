@@ -1,6 +1,6 @@
 # 👋 Salut, moi c’est Grondin Roch 
 
-### 🚀 Développeur passionné par Pythopn/Flask, Nodejs, Rust  
+### 🚀 Développeur passionné par Python/Flask, Nodejs, Rust  
 Je construis des projets propres, minimalistes et bien structurés — toujours avec l’envie de comprendre chaque détail.
 
 ---
@@ -27,11 +27,11 @@ Je construis des projets propres, minimalistes et bien structurés — toujours 
 ---
 
 ## 📫 Me contacter
-- Email : <ton-email>  
-- LinkedIn : <ton-lien>  
-- Site perso : <ton-site>  
+- Email :
+- LinkedIn : 
+- Site perso : 
 
 ---
 
 ### ✨ Fun fact
-> J’aime garder mes environnements propres, minimalistes et parfaitement maîtrisés.
+> J’aime garder mes environnements propres, modulaires, minimalistes et parfaitement maîtrisés.
